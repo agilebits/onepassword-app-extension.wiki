@@ -1,4 +1,4 @@
-This new capability is offered since version `1.1.3` of `1Password App Extension API` and 1Password for iOS 5.3 and it is showcased in the attached [sample projects](https://com-agilebits-users.s3.amazonaws.com/rad/Custom%20UIActivityViewController.zip). 
+This new capability is offered since version `1.1.3` of `1Password App Extension API` and since 1Password for iOS 5.3 and it is showcased in the attached [sample projects](https://com-agilebits-users.s3.amazonaws.com/rad/Custom%20UIActivityViewController.zip). 
 
 #### This new feature is only available for the Web View Filling scenario (`org.appextension.fill-browser-action`)
 
