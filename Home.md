@@ -17,3 +17,9 @@ Welcome to the onepassword-app-extension wiki!
 * [Use Case #4: Web View Filling](https://github.com/AgileBits/onepassword-app-extension#use-case-4-web-view-filling)
     * [SFSafariViewController](https://github.com/AgileBits/onepassword-app-extension#sfsafariviewcontroller)
     * [Adding the 1Password extension to a custom UIActivityViewController](https://github.com/AgileBits/onepassword-app-extension/wiki/Adding-the-1Password-extension-to-a-custom-UIActivityViewController)
+ 
+
+### Projects supporting iOS 7.1 and earlier
+
+* [Projects supporting iOS 7.1 and earlier](https://github.com/AgileBits/onepassword-app-extension#projects-supporting-ios-71-and-earlier)
+* [WKWebView support for projects with iOS 7.1 or earlier as the Deployment Target](https://github.com/AgileBits/onepassword-app-extension#wkwebview-support-for-projects-with-ios-71-or-earlier-as-the-deployment-target)
