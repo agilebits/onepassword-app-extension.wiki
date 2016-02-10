@@ -8,3 +8,12 @@ Welcome to the onepassword-app-extension wiki!
     * [Step 1: Download the Source Code and Sample Apps](https://github.com/AgileBits/onepassword-app-extension#step-1-download-the-source-code-and-sample-apps)
     * [Step 2: Install the Latest versions of 1Password & Xcode](https://github.com/AgileBits/onepassword-app-extension#step-2-install-the-latest-versions-of-1password--xcode)
     * [Step 3: Run the Apps](https://github.com/AgileBits/onepassword-app-extension#step-3-run-the-apps)
+
+### The Capabilities
+
+* [Use Case #1: Native App Login](https://github.com/AgileBits/onepassword-app-extension#use-case-1-native-app-login)
+* [Use Case #2: New User Registration](https://github.com/AgileBits/onepassword-app-extension#use-case-2-new-user-registration)
+* [Use Case #3: Change Password](https://github.com/AgileBits/onepassword-app-extension#use-case-3-change-password)
+* [Use Case #4: Web View Filling](https://github.com/AgileBits/onepassword-app-extension#use-case-4-web-view-filling)
+    * [SFSafariViewController](https://github.com/AgileBits/onepassword-app-extension#sfsafariviewcontroller)
+    * [Adding the 1Password extension to a custom UIActivityViewController](https://github.com/AgileBits/onepassword-app-extension/wiki/Adding-the-1Password-extension-to-a-custom-UIActivityViewController)
