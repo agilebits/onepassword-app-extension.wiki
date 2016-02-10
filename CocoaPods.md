@@ -1,0 +1,1 @@
+The 1Password App Extension API is also available via CocoaPods, simply add pod '1PasswordExtension', '~> 1.7' (for the latest stable release) or pod '1PasswordExtension', :git => 'https://github.com/AgileBits/onepassword-app-extension.git', :branch => 'master' (for the latest nightly) to your Podfile, run pod install from your project directory and you're ready to go.
