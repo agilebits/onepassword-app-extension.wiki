@@ -1,4 +1,4 @@
-Welcome to the onepassword-app-extension wiki!
+Welcome to the 1Password App Extension API wiki!
 
 
 ### Getting Started
